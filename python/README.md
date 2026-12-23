@@ -1,6 +1,6 @@
 # Python project
 
-Python 3.14 with a starting script at `src/main.py`.
+Python 3.15 with a starting script at `src/main.py`.
 
 ## Development
 

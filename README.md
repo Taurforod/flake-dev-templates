@@ -1,13 +1,13 @@
 # Project templates
 
 A collection of opinionated Nix flake templates. The repository currently
-provides one template for Python 3.14 projects.
+provides one template for Python 3.15 projects.
 
 ## Available templates
 
 | Template | Description                                                                                        |
 | -------- | -------------------------------------------------------------------------------------------------- |
-| `python` | Python 3.14, Ruff and Pyright through Nix; uv when Nix is absent; automatic activation with direnv |
+| `python` | Python 3.15, Ruff and Pyright through Nix; uv when Nix is absent; automatic activation with direnv |
 
 ## Getting started
 

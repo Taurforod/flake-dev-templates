@@ -1,10 +1,10 @@
 {
   description = "A collection of project templates";
 
-  outputs = { self }: {
+  outputs = {self}: {
     templates.python = {
       path = ./python;
-      description = "Python 3.14 with Nix, uv, Ruff, Pyright, and direnv";
+      description = "Python 3.15 with Nix, uv, Ruff, Pyright, and direnv";
 
       welcomeText = ''
         # Python project
