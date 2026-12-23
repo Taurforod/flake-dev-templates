@@ -13,7 +13,7 @@ Use `ruff format src` to apply formatting.
 Without Nix: run `uv sync`, then `uv run python src/main.py`.
 uv installs only the dependencies listed in `pyproject.toml`, without
 packaging or installing the project itself. It does not install Ruff or
-Pyright. `requires-python` selects Python 3.14; no `.python-version` is needed.
+Pyright. `requires-python` selects Python 3.15; no `.python-version` is needed.
 
 For automatic activation, install direnv, configure its shell hook, and run
 `direnv allow` once after reviewing `.envrc`. On entry, Nix takes priority;
